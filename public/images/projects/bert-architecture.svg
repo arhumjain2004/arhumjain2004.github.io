@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1856" height="900" viewBox="0 0 928 450" role="img" aria-labelledby="title desc">
+  <title id="title">Research Architecture</title>
+  <desc id="desc">Article text feeds BERT encoding and evidence retrieval. The classifier combines article features with reranked evidence, source metadata and retrieval confidence. FGM is used in adversarial training.</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#343342"/>
+    </pattern>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 6 3 0 6Z" fill="#b6a1ff"/>
+    </marker>
+    <style>
+      text{font:600 23px Arial,sans-serif;fill:#f7f6ff}
+      .minor{font:500 19px Arial,sans-serif;fill:#d1cbe3}
+      .accent{fill:#ff9965}
+      .tile{fill:#211f31;stroke:#655584;stroke-width:1.5}
+      .icon{fill:none;stroke:#c1a8ff;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="928" height="450" fill="#111119"/>
+  <rect width="928" height="450" fill="url(#grid)"/>
+  <rect x="36" y="30" width="6" height="29" rx="3" fill="#ff8247"/>
+  <text x="56" y="55" style="font-size:31px">Research Architecture</text>
+  <text x="891" y="53" text-anchor="end" class="accent" style="font-size:21px">FGM · Adversarial training</text>
+  <g stroke="#b6a1ff" fill="none" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M218 199H245Q255 199 255 189V146Q255 136 265 136H290"/>
+    <path d="M218 224H245Q255 224 255 234V277Q255 287 265 287H290"/>
+    <path d="M633 136H657Q667 136 667 146V189Q667 199 677 199H702"/>
+    <path d="M633 287H657Q667 287 667 277V234Q667 224 677 224H702"/>
+  </g>
+  <rect class="tile" x="36" y="141" width="182" height="142" rx="18"/>
+  <g class="icon" transform="translate(106 166)">
+    <path d="M3 0H28L40 12V48H3ZM28 0V13H40M12 23H31M12 33H26"/>
+  </g>
+  <text x="127" y="255" text-anchor="middle">Article text</text>
+  <rect class="tile" x="295" y="85" width="338" height="102" rx="16"/>
+  <g class="icon" transform="translate(339 135)">
+    <path d="m-23 -10 23 -12 23 12L0 2Zm0 11L0 13 23 1M-23 12 0 24 23 12"/>
+  </g>
+  <text x="380" y="131">BERT encoder</text>
+  <text class="minor" x="380" y="159">Article representation</text>
+  <rect class="tile" x="295" y="236" width="338" height="102" rx="16"/>
+  <g class="icon" transform="translate(334 282)">
+    <circle r="17"/><path d="M12 12 28 28M-7 -4H7M-7 4H2"/>
+  </g>
+  <text x="380" y="282">Evidence retrieval</text>
+  <text class="minor" x="380" y="310">Reranked passages</text>
+  <rect x="707" y="141" width="185" height="142" rx="18" fill="#30201e" stroke="#f7834d" stroke-width="2"/>
+  <g class="icon" transform="translate(800 189)" style="stroke:#ff9965">
+    <path d="M0 -8V3M-19 14V3H19V14"/><circle cy="-16" r="8"/><circle cx="-19" cy="21" r="7"/><circle cx="19" cy="21" r="7"/>
+  </g>
+  <text x="800" y="255" text-anchor="middle" class="accent">Classification</text>
+  <text x="464" y="370" text-anchor="middle" class="minor">Additional inputs · Source metadata and retrieval confidence</text>
+  <path d="M36 389H892" stroke="#454050"/>
+  <text x="38" y="428" style="font-size:22px;fill:#d0bcff">Python<tspan fill="#ff9965">   /   </tspan>BERT<tspan fill="#ff9965">   /   </tspan>PyTorch<tspan fill="#ff9965">   /   </tspan>NLP</text>
+</svg>
